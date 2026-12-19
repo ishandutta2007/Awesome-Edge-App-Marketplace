@@ -58,7 +58,7 @@ The global **Edge App Marketplace, Cloud Integration & Extensible SaaS Ecosystem
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation platform with a thriving community node ecosystem (`n8n-nodes-*`) enabling plug-and-play integrations across hundreds of APIs and AI tools.
