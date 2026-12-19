@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare App Marketplace & Integrations](https://cloudflare.com)**  
-
-  Edge extension ecosystem enabling website and application owners to install third-party analytics, security, consent, and serverless Worker integrations directly at Cloudflare's global edge.
-
-
-
-- **[Shopify App Store](https://shopify.com)**  
-
-  World's largest e-commerce app marketplace featuring thousands of public and custom apps extending storefronts, checkout UI extensions, fulfillment, and marketing workflows.
-
-
-
-- **[Salesforce AppExchange](https://salesforce.com)**  
-
-  Enterprise cloud marketplace offering pre-built business applications, Lightning components, AI agents, and data connectors integrated into the Salesforce CRM ecosystem.
-
-
-
-- **[Atlassian Marketplace](https://atlassian.com)**  
-
-  Developer ecosystem providing thousands of Forge and Connect apps, plugins, and integrations extending Jira, Confluence, Bitbucket, and Jira Service Management.
-
-
-
-- **[HubSpot App Marketplace](https://hubspot.com)**  
-
-  Curated SaaS integration directory connecting HubSpot CRM with marketing automation, billing, customer support, and data sync extensions.
-
-
-
-- **[Netlify Integrations](https://netlify.com)**  
-
-  Composable web platform marketplace allowing developers to add edge functions, authentication, CMS connectors, and observability plugins directly into Netlify build and runtime pipelines.
-
-
-
-- **[Vercel Marketplace](https://vercel.com)**  
-
-  First-party and partner integration hub enabling one-click provisioning and unified billing for edge databases, KV stores, AI SDK providers, and monitoring tools inside Vercel projects.
-
-
-
-- **[AWS Marketplace](https://amazon.com)**  
-
-  Enterprise digital catalog for discovering, subscribing to, and deploying third-party SaaS, AMI, container, Helm, and AI model packages directly onto AWS accounts.
-
-
-
-- **[WordPress.org Plugin Directory](https://wordpress.org)**  
-
-  Massive open-ecosystem plugin marketplace offering over 60,000 free and freemium extensions for SEO, e-commerce, security, caching, and custom workflows.
-
-
-
-- **[Zapier App Directory](https://zapier.com)**  
-
-  No-code integration marketplace connecting 7,000+ cloud applications via automated triggers, actions, and multi-step workflows.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare App Marketplace & Integrations](https://cloudflare.com)** | Edge extension ecosystem enabling website and application owners to install third-party analytics, security, consent, and serverless Worker integrations directly at Cloudflare's global edge. | **$5/month** (Workers Paid; includes 10M requests & 30M CPU ms/mo) or **$20/domain/month** (Pro) | **Free forever:** 100,000 Workers requests/day, 10 ms CPU time/invocation, 128 MB memory, 100 Workers, 5 Cron triggers |
+| **[Shopify App Store](https://shopify.com)** | World's largest e-commerce app marketplace featuring thousands of public and custom apps extending storefronts, checkout UI extensions, fulfillment, and marketing workflows. | **$29/month** billed annually ($39/mo monthly) for Basic; $5/mo for Starter | **3-day free trial** (no credit card required; checkout inactive until paid plan), followed by $1/mo for first 3 months promo |
+| **[Salesforce AppExchange](https://salesforce.com)** | Enterprise cloud marketplace offering pre-built business applications, Lightning components, AI agents, and data connectors integrated into the Salesforce CRM ecosystem. | **$25/user/month** (Starter Suite, monthly or annual) | **Free forever (Free Suite):** Up to 2 users; **30-day free trial** for Starter Suite (no credit card required) |
+| **[Atlassian Marketplace](https://atlassian.com)** | Developer ecosystem providing thousands of Forge and Connect apps, plugins, and integrations extending Jira, Confluence, Bitbucket, and Jira Service Management. | **$9.70/user/month** (Jira Standard monthly; ~$950/yr for up to 10 users) | **Free forever:** Up to 10 users, 2 GB file storage, 100 automation rule runs/month, community support |
+| **[HubSpot App Marketplace](https://hubspot.com)** | Curated SaaS integration directory connecting HubSpot CRM with marketing automation, billing, customer support, and data sync extensions. | **$20/seat/month** (Starter list price; ~$7–$10/seat/mo promo for new customers) | **Free forever:** Up to 2 users, 1,000 marketing contacts, HubSpot branding on forms/emails/chat, basic CRM |
+| **[Netlify Integrations](https://netlify.com)** | Composable web platform marketplace allowing developers to add edge functions, authentication, CMS connectors, and observability plugins directly into Netlify build and runtime pipelines. | **$9/month** (Personal, 1,000 credits) or **$20/month** (Pro, 3,000 credits, unlimited members) | **Free forever:** 300 credits/month (~15 GB bandwidth at 20 credits/GB); hard limit pauses site when exhausted |
+| **[Vercel Marketplace](https://vercel.com)** | First-party and partner integration hub enabling one-click provisioning and unified billing for edge databases, KV stores, AI SDK providers, and monitoring tools inside Vercel projects. | **$20/month** per deploying seat (Pro; includes $20 usage credit & 1 TB transfer) | **Free forever (Hobby, non-commercial only):** 100 GB bandwidth, 1M edge requests, 1M function invocations, 100 deploys/day, 200 projects |
+| **[AWS Marketplace](https://amazon.com)** | Enterprise digital catalog for discovering, subscribing to, and deploying third-party SaaS, AMI, container, Helm, and AI model packages directly onto AWS accounts. | **$0.005–$0.01/hr+** (underlying EC2/infra pay-as-you-go; 3% SaaS / 20% AMI seller fee) | **12-month Free Tier** (750 hrs/mo `t2.micro`/`t3.micro` EC2, 5 GB S3) + **Always Free** (1M Lambda reqs/mo); 14–30 day vendor software trials (infra billed separately) |
+| **[WordPress.org Plugin Directory](https://wordpress.org)** | Massive open-ecosystem plugin marketplace offering over 60,000 free and freemium extensions for SEO, e-commerce, security, caching, and custom workflows. | **$0** for WordPress.org software & directory; WordPress.com Personal starts at **$4/month** (billed annually) | **Free forever (WordPress.com):** Subdomain only, 1 GB storage, mandatory ads, no custom plugins/themes; **WordPress.org** is 100% free (self-hosted) |
+| **[Zapier App Directory](https://zapier.com)** | No-code integration marketplace connecting 7,000+ cloud applications via automated triggers, actions, and multi-step workflows. | **$19.99/month** billed annually ($29.99/mo monthly) for Professional (750 tasks/mo) | **Free forever:** 100 tasks/month, 2-step Zaps only, 15-minute polling interval, core apps only, 1 user |
 
 
 
